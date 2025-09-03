@@ -1,0 +1,28 @@
+[project]
+name = "handbook-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dnlattsph", email = "dnlatt@sph.com.sg" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-generativeai>=0.8.5",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-google-genai>=1.0.0",  # Add this
+    "langchain-pinecone>=0.1.0",     # Add this if using Pinecone
+    "langchain-text-splitters>=0.3.11",
+    "openai>=1.102.0",
+    "pinecone-client>=6.0.0",
+    "pypdf>=6.0.0",
+    "tiktoken>=0.11.0",
+]
+
+[project.scripts]
+handbook-bot = "handbook_bot:main"
+
+[build-system]
+requires = ["uv_build>=0.8.14,<0.9.0"]
+build-backend = "uv_build"
